@@ -186,7 +186,7 @@ export default function AboutPage() {
 
       <section className="bg-slate-50 py-12">
         <div className="mx-auto max-w-6xl px-4">
-          <OfferCouponBanner />
+          <OfferCouponBanner ctaHref="/contact/#quote-form" />
           <div className="mt-8 text-center">
             <TrackedPhone
               location="about-bottom-cta"

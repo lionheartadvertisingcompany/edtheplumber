@@ -121,7 +121,7 @@ export default function ServicesHubPage() {
 
       <section className="bg-slate-50 py-12">
         <div className="mx-auto max-w-6xl px-4">
-          <OfferCouponBanner />
+          <OfferCouponBanner ctaHref="/contact/#quote-form" />
         </div>
       </section>
     </>

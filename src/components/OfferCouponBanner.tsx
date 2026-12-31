@@ -6,9 +6,13 @@ import { TrackedPhone } from "@/components/TrackedPhone";
 
 interface OfferCouponBannerProps {
   cityLabel?: string;
+  ctaHref?: string;
 }
 
-export function OfferCouponBanner({ cityLabel = "Monmouth County" }: OfferCouponBannerProps) {
+export function OfferCouponBanner({
+  cityLabel = "Monmouth County",
+  ctaHref = "#quote-form",
+}: OfferCouponBannerProps) {
   return (
     <div className="overflow-hidden rounded-2xl border border-brand-gold/40 bg-gradient-to-r from-brand-navy-deep via-brand-navy to-[#1b2d4e] p-6 text-white shadow-xl sm:p-8">
       <div className="grid grid-cols-1 items-center gap-6 md:grid-cols-[auto_1fr_auto]">
@@ -35,7 +39,7 @@ export function OfferCouponBanner({ cityLabel = "Monmouth County" }: OfferCoupon
         </div>
         <div className="flex flex-col items-stretch gap-2.5 sm:flex-row md:flex-col">
           <a
-            href="#quote-form"
+            href={ctaHref}
             onClick={() => {
               void trackCouponClaim(`15% OFF New Customers (${cityLabel})`);
             }}
