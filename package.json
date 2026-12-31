@@ -1,0 +1,37 @@
+{
+  "name": "ed-the-plumber-llc-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 4173",
+    "build": "tsx scripts/generate-llms.ts && tsx scripts/generate-video-sitemap.ts && next build && tsx scripts/validate-schema.ts",
+    "start": "next start -p 4173",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "optimize:images": "tsx scripts/optimize-images.ts",
+    "generate:llms": "tsx scripts/generate-llms.ts",
+    "generate:video-sitemap": "tsx scripts/generate-video-sitemap.ts",
+    "validate:schema": "tsx scripts/validate-schema.ts",
+    "qa": "npm run typecheck && npm run lint && npm run build"
+  },
+  "dependencies": {
+    "lucide-react": "^0.475.0",
+    "next": "^15.2.4",
+    "piexifjs": "^1.0.6",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.4",
+    "@types/react": "^19.0.10",
+    "@types/react-dom": "^19.0.4",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^9.20.0",
+    "eslint-config-next": "^15.2.4",
+    "postcss": "^8.5.2",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

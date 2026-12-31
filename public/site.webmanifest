@@ -1,0 +1,21 @@
+{
+  "name": "Ed The Plumber LLC — Monmouth County, NJ",
+  "short_name": "Ed The Plumber",
+  "description": "Licensed and insured NJ Master Plumber (#1364700) serving Monmouth County, New Jersey with drain cleaning, water heaters, leak repair, and 24-hour emergency plumbing.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#102340",
+  "icons": [
+    {
+      "src": "assets/icons/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icons/android-chrome-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
